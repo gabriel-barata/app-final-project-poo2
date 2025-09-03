@@ -42,3 +42,7 @@ testem.log
 Thumbs.db
 
 .vscode
+.angular
+
+docker-compose.yaml
+init.sql

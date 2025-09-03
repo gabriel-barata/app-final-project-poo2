@@ -1,0 +1,32 @@
+<div class="container">
+    <mat-card-title>Alunos</mat-card-title>
+    <br>
+    <mat-card-subtitle><br>Cadastrar Novo Aluno</mat-card-subtitle>
+    <mat-divider></mat-divider>
+    <br>
+    <mat-form-field appearance="outline">
+        <mat-label>Nome do Aluno</mat-label>
+        <input matInput placeholder="Digite o nome do aluno" [(ngModel)]="aluno.nome" name="nome" required>
+        <mat-icon matSuffix>person</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+        <mat-label>Sexo</mat-label>
+        <input matInput placeholder="M ou F" [(ngModel)]="aluno.sexo" name="sexo" required maxlength="1">
+        <mat-icon matSuffix>wc</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+        <mat-label>Data de Nascimento</mat-label>
+        <input matInput type="date" [(ngModel)]="aluno.dt_nasc" name="dt_nasc" required>
+    </mat-form-field>
+
+    <div class="botoes-container">
+        <button class="btn" (click)="inserirAluno()">
+            Salvar <span class="material-icons">save</span>
+        </button>
+        <button class="btn" (click)="cancelar()">
+            Cancelar <span class="material-icons">cancel</span>
+        </button>
+    </div>
+</div>
